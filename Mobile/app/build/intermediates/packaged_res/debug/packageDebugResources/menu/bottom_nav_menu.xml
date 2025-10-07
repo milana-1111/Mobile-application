@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/gameFragment"
+        android:icon="@android:drawable/ic_media_play"
+        android:title="Game" />
+    <item
+        android:id="@+id/wordPracticeFragment"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Word Practice" />
+    <item
+        android:id="@+id/listeningFragment"
+        android:icon="@android:drawable/ic_btn_speak_now"
+        android:title="Listening" />
+    <item
+        android:id="@+id/colorFragment"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Colors" />
+</menu>

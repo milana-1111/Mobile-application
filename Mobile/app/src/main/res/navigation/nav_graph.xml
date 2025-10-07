@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/gameFragment">
+
+    <fragment
+        android:id="@+id/gameFragment"
+        android:name="com.example.Mobile.GameFragment"
+        android:label="Guess the Animal"
+        tools:layout="@layout/fragment_game" />
+
+    <fragment
+        android:id="@+id/wordPracticeFragment"
+        android:name="com.example.Mobile.WordPracticeFragment"
+        android:label="Word Practice"
+        tools:layout="@layout/fragment_word_practice" />
+
+    <fragment
+        android:id="@+id/listeningFragment"
+        android:name="com.example.Mobile.ListeningFragment"
+        android:label="Listening"
+        tools:layout="@layout/fragment_listening" />
+
+    <fragment
+        android:id="@+id/colorFragment"
+        android:name="com.example.Mobile.ColorFragment"
+        android:label="Colors"
+        tools:layout="@layout/fragment_color" />
+
+</navigation>

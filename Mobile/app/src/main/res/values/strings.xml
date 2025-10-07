@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Mobile</string>
+    <string name="guess_the_animal">Guess the animal</string>
+    <string name="visit_who">Visit who is in here</string>
+    <string name="check">Check</string>
+    <string name="next">Next</string>
+    <string name="try_again">Try again</string>
+    <string name="correct_message">Holy Mekji That is Right!</string>
+    <string name="wrong_message">Eh? Wrong answer.\nThat is Raccon</string>
+    <string name="word_practice">Word practice</string>
+    <string name="listening">Listening</string>
+    <string name="gardener">gardener</string>
+    <string name="cucumber">cucumber</string>
+    <string name="check_my_speech">Check my speech</string>
+    <string name="press_and_say">Please press button and say this word. Our service will check your pronunciation</string>
+    <string name="solid_color">SOLID COLOR</string>
+    <string name="opacity">OPACITY</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
